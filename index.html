@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Grønberg</title>
+  </head>
+  <body>
+    <div id="header" class="wrapper">
+      <header class="header header--anim">
+				<a href="#header" class="header__logo anim--down">Jacob Grönberg</a>
+				<nav class="header__menu menu">
+					<button type="button" class="menu__icon icon-menu anim--down">
+						<span></span><small></small>
+					</button>
+					<div  class="menu__body">
+						<ul class="menu__list">
+							<li class="menu__item">
+								<a data-goto="#" href="#" class="menu__link">Home</a>
+							</li>
+							<li class="menu__item">
+								<a data-goto=".latest-works" href="#" class="menu__link">Projects</a>
+							</li>
+							<li class="menu__item">
+								<a data-goto=".exibitions" href="#" class="menu__link">Exhibitions</a>
+							</li>
+							<li class="menu__item">
+								<a data-goto=".reviews" href="#" class="menu__link">About</a>
+							</li>
+							<li class="menu__item">
+								<a data-goto=".footer" href="#" class="menu__link">Contact</a>
+							</li>
+						</ul>
+						<ul class="menu__social social">
+							<li class="social__item">
+								<a href="#" target="_blank" class="social__link">Twitter</a>
+							</li>
+							<li class="social__item">
+								<a href="#" target="_blank" class="social__link">Instagram</a>
+							</li>
+							<li class="social__item">
+								<a href="#" target="_blank" class="social__link">FAcebook</a>
+							</li>
+						</ul>
+					</div>
+				</nav>
+      </header>
+      <main class="page">
+				<section class="page__hero hero hero--anim">
+					<div class="hero__container">
+						<div class="hero__content">
+							<div class="hero__header">
+								<h1 class="hero__title anim--right">Jacob <br> Grønberg</h1>
+								<h2 class="hero__sub-title ">
+									<span class="anim--right">Photographer</span>
+									<span class="anim--left">& Visual artist</span>
+								</h2>
+							</div>
+							<div class="hero__author author">
+								<figure class="author__picture">
+									<img class="author__image anim--down" src="./images/main/jacob.jpg" alt="author">
+									<figcaption class="author__caption anim--up">Hi, Im Jacob</figcaption>
+								</figure>
+								<a href="#" class="author__action action anim--zoom">Work<br>With Me</a>
+							</div>
+						</div>
+						<div class="hero__media">
+							<div class="hero__body ">
+								<img src="./images/main/main-image.jpg" alt="hero" class="hero__image">
+								<a href="#" data-goto="#services" class="hero__scroll scroll-hero anim--down">
+									<span class="scroll-hero__label ">Scroll Down<br>& Explore</span>
+								</a>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section id="services" class="page__services services services--anim">
+					<div class="services__container">
+						<h2 class="services__title anim--right">Services</h2>
+						<ol class="services__list">
+							<li class="services__item  ">
+								<a href="#" class="services__name anim--delay-left">Photo Shooting</a>
+								<div class="services__description anim--delay-left">
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+								</div>
+							</li>
+							<li class="services__item">
+								<a href="#" class="services__name anim--delay-left">Video Editing</a>
+								<div class="services__description anim--delay-left">
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+								</div>
+							</li>
+							<li class="services__item ">
+								<a href="#" class="services__name anim--delay-left">Art Direction</a>
+								<div class="services__description anim--delay-left">
+									<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+								</div>
+							</li>
+						</ol>
+					</div>
+				</section> 
+				<section class="page__latest-works latest-works latest-works--anim">
+					<div class="latest-works__container">
+						<div class="latest-works__block-header block-header">
+              <h2 class="block-header__title anim--right">Latest <span>Work</span></h2>
+              <a href="" class="block-header__link arrow-link icon-arrow anim--left"
+                >View All</a>
+            </div>
+						<div class="latest-works__items">
+							<div class="latest-works__column">
+								<article class="latest-works__item item-work">
+									<a href="#" class="item-work__link">
+										<div class="item-work__title anim--right">
+											Dancing in <br> Black & <span>White</span>
+										</div>
+										<figure class="item-work__media">
+											<img class="item-work__image" src="./images/item-work/item-work-1.jpg" alt="item-work">
+											<figcaption class="item-work__caption">New York <br> October 2021</figcaption>
+										</figure>
+									</a>
+								</article>
+								<article class="latest-works__item item-work">
+									<a href="#" class="item-work__link">
+										<div class="item-work__title anim--right">
+											WEek <span>Fashion</span>
+										</div>
+										<figure class="item-work__media">
+											<img class="item-work__image" src="./images/item-work/item-work-2.jpg" alt="item-work">
+											<figcaption class="item-work__caption">New York <br> October 2021</figcaption>
+										</figure>
+									</a>
+								</article>
+							</div>
+							<div class="latest-works__column">
+								<article class="latest-works__item item-work">
+									<a href="#" class="item-work__link">
+										<div class="item-work__title anim--left">
+											Style <span>& Fashion</span>
+										</div>
+										<figure class="item-work__media">
+											<img class="item-work__image" src="./images/item-work/item-work-3.jpg" alt="item-work">
+											<figcaption class="item-work__caption">New York <br> October 2021</figcaption>
+										</figure>
+									</a>
+								</article>
+								<article class="latest-works__item item-work">
+									<a href="#" class="item-work__link">
+										<div class="item-work__title anim--left">
+											One <span>Eye</span>
+										</div>
+										<figure class="item-work__media">
+											<img class="item-work__image" src="./images/item-work/item-work-4.jpg" alt="item-work">
+											<figcaption class="item-work__caption">New York <br> October 2021</figcaption>
+										</figure>
+									</a>
+								</article>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="page__exibitions exibitions exibitions--anim">
+					<div class="exibitions__container">
+						<div class="exibitions__block-header block-header">
+              <h2 class="block-header__title anim--right">Exhibitions<span>‘22</span></h2>
+              <a href="" class="block-header__link arrow-link icon-arrow anim--left"
+                >View All</a>
+            </div>
+						<ul class="exibitions__list">
+							<li class="exibitions__item item-exibitions anim--delay-right">
+								<a href="#" class="item-exibitions__picture">
+									<img src="./images/exibitions/exibitions-1.jpg" alt="exibitions-1" class="item-exibitions__image"></img>
+								</a>
+								<div class="item-exibitions__body">
+									<div class="item-exibitions__content">
+										<div class="item-exibitions__place">
+											<span>New York</span>
+											<span>Town Hall</span>
+											<span>2022</span>
+										</div>
+										<h4 class="item-exibitions__title">
+											<a href="#" class="item-exibitions__link-title">Independent <span>Beauty</span></a>
+										</h4>
+										<div class="item-exibitions__text">
+											<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, 
+												sed diam nonumy eirmod tempor invidunt ut labore et dolore magna 
+												aliquyam erat, sed diam voluptua.</p>
+										</div>
+									</div>
+									<a href="#" class="item-exibitions__buy arrow-link arrow-link--dark icon-arrow-up">Buy Ticket</a>
+								</div>
+								<div class="item-exibitions__date">
+									<small>Jun</small>16
+								</div>
+							</li>
+							<li class="exibitions__item item-exibitions anim--delay-right">
+								<a href="#" class="item-exibitions__picture">
+									<img src="./images/exibitions/exibitions-2.jpg" alt="exibitions-1" class="item-exibitions__image"></img>
+								</a>
+								<div class="item-exibitions__body">
+									<div class="item-exibitions__content">
+										<div class="item-exibitions__place">
+											<span>Berlin</span>
+											<span>Kunsthalle</span>
+											<span>2022</span>
+										</div>
+										<h4 class="item-exibitions__title">
+											<a href="#" class="item-exibitions__link-title">In Humanity  We <span>Trust</span></a>
+										</h4>
+										<div class="item-exibitions__text">
+											<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod.</p>
+										</div>
+									</div>
+									<a href="#" class="item-exibitions__buy arrow-link arrow-link--dark icon-arrow-up">Buy Ticket</a>
+								</div>
+								<div class="item-exibitions__date">
+									<small>Mar</small>02
+								</div>
+							</li>
+							<li class="exibitions__item item-exibitions anim--delay-right">
+								<a href="#" class="item-exibitions__picture">
+									<img src="./images/exibitions/exibitions-3.jpg" alt="exibitions-1" class="item-exibitions__image"></img>
+								</a>
+								<div class="item-exibitions__body">
+									<div class="item-exibitions__content">
+										<div class="item-exibitions__place">
+											<span>New York</span>
+											<span>Town Hall</span>
+											<span>2022</span>
+										</div>
+										<h4 class="item-exibitions__title">
+											<a href="#" class="item-exibitions__link-title">Berlin AT <span>Night</span></a>
+										</h4>
+										<div class="item-exibitions__text">
+											<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor 
+												invidunt ut labore et dolore..</p>
+										</div>
+									</div>
+									<a href="#" class="item-exibitions__buy arrow-link arrow-link--dark icon-arrow-up">Buy Ticket</a>
+								</div>
+								<div class="item-exibitions__date">
+									<small>Feb</small>01
+								</div>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<section class="page__reviews reviews reviews--anim">
+					<div class="reviews__container">
+						<div class="reviews__content">
+							<h2 class="reviews__title anim--down">What my <br> Clients <span>Say</span></h2>
+							<h3 class="reviews__sub-title anim--zoom">Worked with Over <span>50 clients</span> <br>
+								around the world</h3>
+								<a href="#" class="reviews__button button icon-arrow anim--up">Work With Me</a>
+						</div>
+						<div class="reviews__items">
+							<article class="reviews__item item-reviews anim--delay-left">
+								<figure class="item-reviews__picture">
+									<img src="./images/reviews/reviews-1.jpg" alt="item-reviews" class="item-reviews__avatar">
+								</figure>
+								<blockquote class="item-reviews__body">
+									<h4 class="item-reviews__title">I Really Enjoyed Working <br> With Jacob</h4>
+									<div class="item-reviews__text">
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+										<p>Enim lobortis scelerisque fermentum dui faucibus in ornare quam viverra. 
+											Laoreet sit amet cursus sit amet dictum sit amet justo. </p>
+									</div>
+									<cite class="item-reviews__author"><span>Michelle Lindstrøm</span> 
+										<span>Photoshoot</span></cite>
+								</blockquote>
+							</article>
+							<article class="reviews__item item-reviews anim--delay-left">
+								<figure class="item-reviews__picture">
+									<img src="./images/reviews/reviews-2.jpg" alt="item-reviews" class="item-reviews__avatar">
+								</figure>
+								<blockquote class="item-reviews__body">
+									<h4 class="item-reviews__title">I Really Enjoyed Working <br> With Jacob</h4>
+									<div class="item-reviews__text">
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+									</div>
+									<cite class="item-reviews__author"><span>Jannis Jackson</span> 
+										<span>Art Direction</span></cite>
+								</blockquote>
+							</article>
+							<article class="reviews__item item-reviews anim--delay-left">
+								<figure class="item-reviews__picture">
+									<img src="./images/reviews/reviews-3.jpg" alt="item-reviews" class="item-reviews__avatar">
+								</figure>
+								<blockquote class="item-reviews__body">
+									<h4 class="item-reviews__title">I Really Enjoyed Working <br> With Jacob</h4>
+									<div class="item-reviews__text">
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+											incididunt ut labore et dolore magna aliqua. Enim lobortis scelerisque fermentum 
+											dui faucibus in ornare quam viverra.</p>
+									</div>
+									<cite class="item-reviews__author"><span>Daniela Berg</span> 
+										<span>Video Editing</span></cite>
+								</blockquote>
+							</article>
+						</div>
+					</div>
+				</section>
+				<section class="page__lets-work lets-work lets-work--anim">
+					<div class="lets-work__container">
+						<a href="#" class="lets-work__link">
+							<div class="lets-work__circle action anim--zoom">Get in <br>Touch</div>
+							<h2 class="lets-work__title anim--left">Let’s Work <br><span>Together</span></h2>
+						</a>
+					</div>
+				</section>
+			</main>
+      <footer class="footer footer--anim">
+				<div class="footer__container">
+					<div data-spollers="767.98" class="footer__body">
+						<div class="footer__content">
+							<div class="footer__title anim--right">Jacob <br> Grønberg</div>
+							<div class="footer__sub-title anim--up">Photograph & Visual Artist</div>
+						</div>
+							<div class="footer__menu menu-footer spollers anim--up">
+								<button type="button" data-spoller class="menu-footer__title spollers__title">Menu</button>
+								<ul class="menu-footer__list">
+									<li class="menu-footer__item">
+										<a href="#" class="menu-footer__link">Home</a>
+										<a href="#" class="menu-footer__link">Projects</a>
+										<a href="#" class="menu-footer__link">Exhibitions</a>
+										<a href="#" class="menu-footer__link">About</a>
+										<a href="#" class="menu-footer__link">Contact</a>
+									</li>
+								</ul>
+							</div>
+							<div class="footer__menu menu-footer spollers anim--left">
+								<button type="button" data-spoller class="menu-footer__title spollers__title">Info</button>
+								<ul class="menu-footer__list">
+									<li class="menu-footer__item">
+										<a href="#" class="menu-footer__link">Styleguide</a>
+										<a href="#" class="menu-footer__link">Licensing</a>
+										<a href="#" class="menu-footer__link">Changelog</a>
+									</li>
+								</ul>
+							</div>
+					</div>
+					<ul class="footer__social social anim--up">
+						<li class="social__item ">
+							<a href="#" target="_blank" class="social__link">Twitter</a>
+						</li>
+						<li class="social__item">
+							<a href="#" target="_blank" class="social__link">Instagram</a>
+						</li>
+						<li class="social__item">
+							<a href="#" target="_blank" class="social__link">FAcebook</a>
+						</li>
+					</ul>
+				</div>
+			</footer>
+    </div>
+    <script src="js/burger.js"></script>
+    <script src="js/spoller.js"></script>
+    <!-- <script src="js/data-line-effect.js"></script> -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+	<script src="js/slider_swiper.js"></script> -->
+    <script src="js/anim.js"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+.spollers {
+  display: grid;
+  gap: 15px;
+}
+
+.spollers__item {
+  font-size: rem(20);
+}
+
+.spollers__title {
+  width: 100%;
+  cursor: default;
+  text-align: left;
+  padding: rem(10) rem(15);
+  position: relative;
+}
+._init .spollers__title {
+  cursor: pointer;
+}
+._init .spollers__title::before, ._init .spollers__title::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  background-color: #94a3b8;
+  height: 2px;
+  width: 10px;
+  transition: transform 0.5s ease 0s;
+}
+._init .spollers__title::before {
+  transform: translate(-75%, -50%) rotate(40deg);
+}
+._init .spollers__title::after {
+  transform: translate(0, -50%) rotate(-40deg);
+}
+._init .spollers__title._active::before {
+  transform: translateX(-75%) rotate(-40deg);
+}
+._init .spollers__title._active::after {
+  transform: rotate(40deg);
+}
+
+.spollers__body {
+  padding: rem(20);
+}
